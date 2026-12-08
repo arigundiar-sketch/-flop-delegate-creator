@@ -1,0 +1,19 @@
+{
+  "version": "1.3.3",
+  "packageUrl": "https://flop-delegate-creator.vercel.app/flop-delegate-creator-1.3.3.html",
+  "packageSha256": "9d3db16bdaf22c287db67cf2c055748590e23b4b5a8c36f18b9b6d7e4b38d66f",
+  "packageBytes": 1521203,
+  "releasedAt": "2026-12-08T12:25:20.417Z",
+  "notes": "v1.3.3: Connect Talisman fixed \u2014 the SDK's connectInjected dynamic-imported its optional peer dep '@polkadot/extension-dapp', which cannot be bundled into a single-file page, so Step 1 failed in every browser; the page now ships its own connectInjected that loads @polkadot/extension-dapp 0.46.6 (direct dependency) with a static-literal dynamic import esbuild can bundle. Skip status now states the true reason (underfunded vs already-done). Invite section states up front that invite links need a hosted page URL and do not work from a file copy (hosting approved 8 Dec 2026, D2 reversed; URL to be set after v1.3.3).",
+  "minCompatibleVersion": "1.0.0",
+  "limits": {
+    "maxSessionDurationBlocks": 864000,
+    "maxSessionDurationHours": 240,
+    "circuitBreakerMaxSpendFlop": 250,
+    "existentialDepositFlop": 0.01,
+    "maxWalletsPerRun": 25,
+    "cliVersion": "0.11.1",
+    "sdkVersion": "0.15.1"
+  },
+  "publishNote": "Only Muse/Ryan can publish to the shared update source. Instances only read this manifest and verify the package SHA-256 before applying. An update never wipes wallet/delegate data. Hosted on Vercel (D2 reversed 8 Dec 2026, hosting approved so the invite link works). App: https://flop-delegate-creator.vercel.app/ Package: https://flop-delegate-creator.vercel.app/flop-delegate-creator-1.3.3.html Manifest: https://flop-delegate-creator.vercel.app/update-manifest.json"
+}
